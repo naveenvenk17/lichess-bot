@@ -1,0 +1,8 @@
+
+path: C:\Users\navee\OneDrive\projects\board-to-fen\dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 14
+names: ['white_pawn', 'white_knight', 'white_bishop', 'white_rook', 'white_queen', 'white_king', 'black_pawn', 'black_knight', 'black_bishop', 'black_rook', 'black_queen', 'black_king', 'white_empty', 'black_empty']
